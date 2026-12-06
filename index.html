@@ -1,710 +1,275 @@
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>Rehmishka | Portfolio</title>
-  <meta content="Portfolio of Harnoor Kaur - Student Developer, Writer & Java Programmer" name="description">
-  <meta content="portfolio, developer, java, web development" name="keywords">
-
-  <!-- Favicons -->
-  <link href="portfolio.png" rel="icon">
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Jost:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,70[...]
-
-  <!-- Vendor CSS Files -->
-  <link href="vendor/aos/aos.css" rel="stylesheet">
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="vendor/remixicon/remixicon.css" rel="stylesheet">
-  <link href="vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="css/style.css" rel="stylesheet">
-
-
-  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-  <!-- Mobile Optimization Styles -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Harnoor Kaur — student writer, original story creator, and creative technologist. Explore her webnovel and creative work.">
+  <meta name="theme-color" content="#090d18">
+  <title>Harnoor Kaur | Writer & Story Creator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
-    /* Header Navigation Styles */
-  
-   
-    /* Mobile-first responsive improvements */
-    @media (max-width: 768px) {
-      /* Hero Section */
-      h1 {
-        font-size: 2rem !important;
-      }
-      
-      h4 {
-        font-size: 1.25rem !important;
-      }
-
-      /* Hero buttons - stack on mobile */
-      .btn-group-mobile {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-      }
-
-      .btn-group-mobile .btn {
-        margin-left: 0 !important;
-        width: 100%;
-      }
-
-      /* Hero image sizing */
-      #hero img {
-        max-height: 400px !important;
-        margin-top: 20px;
-      }
-
-      /* Section titles */
-      .section-title h2 {
-        font-size: 1.75rem !important;
-      }
-
-      /* Project cards - better spacing */
-      .icon-box {
-        padding: 1.5rem !important;
-      }
-
-      /* Skills grid - 2 columns on mobile */
-      .row.g-4 > div {
-        min-width: 0;
-      }
-
-      .col-md-3 {
-        width: 50% !important;
-        max-width: none;
-        padding: 0.5rem;
-      }
-
-      /* FAQ section */
-      .faq-list a {
-        font-size: 1rem !important;
-        padding: 10px !important;
-      }
-
-      /* Contact section - full width form */
-      .col-lg-5, .col-lg-7 {
-        max-width: 100% !important;
-      }
-
-      /* Background image text size */
-      .test h1 {
-        font-size: 1.5rem !important;
-        padding: 20px !important;
-        text-align: center;
-      }
-
-      /* Parallax sections on mobile */
-      .test {
-        min-height: 300px !important;
-      }
+    :root {
+      --bg: #090d18;
+      --panel: #111827;
+      --panel-soft: #151e30;
+      --text: #f5f7fb;
+      --muted: #aab4c5;
+      --accent: #a78bfa;
+      --accent-2: #67e8f9;
+      --line: rgba(255,255,255,.11);
+      --max: 1120px;
     }
-
-    @media (max-width: 576px) {
-      /* Extra small devices */
-      h1 {
-        font-size: 1.5rem !important;
-      }
-
-      h4 {
-        font-size: 1rem !important;
-      }
-
-      .section-title h2 {
-        font-size: 1.5rem !important;
-      }
-
-      .col-md-3 {
-        width: 100% !important;
-      }
-
-      .test h1 {
-        font-size: 1.25rem !important;
-      }
-
-      .icon-box {
-        padding: 1rem !important;
-      }
-
-      .card {
-        padding: 1rem !important;
-      }
-
-      .display-3 {
-        font-size: 2rem !important;
-      }
-
-      /* Extra small parallax height */
-      .test {
-        min-height: 250px !important;
-      }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: "DM Sans", sans-serif; line-height: 1.65;
     }
-
-    /* Ensure images are responsive */
-    img {
-      max-width: 100%;
-      height: auto;
-      display: block;
+    a { color: inherit; }
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(9,13,24,.88); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
     }
-
-    /* Improve touch targets for mobile */
-    a, button {
-      min-height: 44px;
-      padding: 10px 15px;
+    nav { min-height: 72px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { text-decoration:none; font-weight:700; letter-spacing:.04em; }
+    .brand span { color: var(--accent); }
+    .navlinks { display:flex; flex-wrap:wrap; gap:22px; }
+    .navlinks a { color:var(--muted); text-decoration:none; font-size:.93rem; }
+    .navlinks a:hover { color:var(--text); }
+    .hero { padding: 100px 0 82px; overflow:hidden; position:relative; }
+    .hero:before {
+      content:""; position:absolute; width:520px; height:520px; border-radius:50%;
+      background: radial-gradient(circle, rgba(167,139,250,.19), transparent 68%);
+      top:-210px; right:-130px; pointer-events:none;
     }
-
-    /* Better spacing on mobile */
-    .container {
-      padding-left: 15px;
-      padding-right: 15px;
+    .eyebrow { color:var(--accent-2); text-transform:uppercase; letter-spacing:.19em; font-size:.75rem; font-weight:700; }
+    h1,h2,h3 { line-height:1.12; }
+    h1 { font:600 clamp(2.7rem, 7vw, 5.4rem)/1.08 "Playfair Display", serif; max-width:850px; margin:20px 0; }
+    h1 em { color:var(--accent); font-style:normal; }
+    .hero-copy { max-width:690px; color:var(--muted); font-size:1.12rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:13px; margin-top:30px; }
+    .btn {
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      padding:13px 20px; border-radius:999px; text-decoration:none; font-weight:700;
+      border:1px solid var(--line); transition:transform .2s, background .2s;
     }
-
-    /* Base background image styles */
-    .test {
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      min-height: 400px;
-      width: 100%;
+    .btn:hover { transform:translateY(-2px); }
+    .btn-primary { background:linear-gradient(110deg,var(--accent),#7c9cff); color:#101321; border:0; }
+    .btn-secondary { background:rgba(255,255,255,.04); }
+    section { padding:76px 0; border-top:1px solid var(--line); }
+    .section-kicker { color:var(--accent-2); text-transform:uppercase; letter-spacing:.16em; font-size:.72rem; font-weight:700; }
+    .section-title { font:600 clamp(2rem,4vw,3.1rem) "Playfair Display",serif; margin:10px 0 14px; }
+    .section-intro { color:var(--muted); max-width:700px; margin:0 0 30px; }
+    .feature {
+      display:grid; grid-template-columns: .9fr 1.1fr; gap:34px; align-items:stretch;
+      background:linear-gradient(135deg,rgba(167,139,250,.12),rgba(103,232,249,.05));
+      border:1px solid var(--line); border-radius:26px; padding:clamp(22px,4vw,42px);
     }
-
-    /* Parallax effect for desktop devices only */
-    @media (min-width: 769px) {
-      .test {
-        background-attachment: fixed;
-        min-height: 500px;
-      }
+    .book-art {
+      min-height:330px; border-radius:18px; padding:28px; display:flex; flex-direction:column;
+      justify-content:space-between; background:
+        radial-gradient(circle at 80% 15%,rgba(103,232,249,.25),transparent 30%),
+        radial-gradient(circle at 15% 85%,rgba(167,139,250,.38),transparent 38%),
+        linear-gradient(145deg,#202b46,#101522 70%);
+      border:1px solid rgba(255,255,255,.13);
     }
-
-    /* Form improvements for mobile */
-    .form-control {
-      min-height: 44px;
-      font-size: 1rem;
+    .book-art small { color:#d7d9ff; letter-spacing:.18em; text-transform:uppercase; }
+    .book-art strong { font:600 clamp(1.8rem,4vw,3rem)/1.12 "Playfair Display",serif; max-width:360px; }
+    .book-art span { color:#c7cce0; font-size:.9rem; }
+    .feature h3 { font:600 clamp(1.7rem,3vw,2.4rem) "Playfair Display",serif; margin:8px 0 16px; }
+    .feature p { color:var(--muted); }
+    .meta { display:flex; flex-wrap:wrap; gap:9px; margin:20px 0; }
+    .tag { border:1px solid var(--line); border-radius:999px; padding:6px 11px; color:#d8dced; font-size:.82rem; }
+    .note { color:#c5cde0; font-size:.9rem; border-left:2px solid var(--accent); padding-left:13px; margin-top:20px; }
+    .two-col { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+    .card {
+      background:var(--panel); border:1px solid var(--line); border-radius:20px; padding:25px;
     }
-
-    .form-group label {
-      margin-bottom: 0.5rem;
-      font-size: 0.95rem;
+    .card h3 { margin:0 0 10px; font-size:1.2rem; }
+    .card p { color:var(--muted); margin:0; }
+    .card .symbol { color:var(--accent-2); font-size:1.5rem; margin-bottom:14px; }
+    .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .step { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:22px; }
+    .step b { color:var(--accent); display:block; font-size:.8rem; letter-spacing:.13em; margin-bottom:12px; }
+    .step p { color:var(--muted); margin-bottom:0; }
+    .contact {
+      background:linear-gradient(120deg,rgba(167,139,250,.13),rgba(103,232,249,.07));
+      border:1px solid var(--line); border-radius:24px; padding:clamp(24px,5vw,48px);
     }
-
-    /* Enhanced text visibility on background images */
-    .test h1 {
-      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7), -2px -2px 8px rgba(0, 0, 0, 0.7);
-      font-weight: bold;
-      letter-spacing: 1px;
+    .contact p { color:var(--muted); max-width:650px; }
+    footer { padding:28px 0; color:var(--muted); font-size:.88rem; }
+    footer .wrap { display:flex; justify-content:space-between; gap:15px; flex-wrap:wrap; }
+    @media (max-width:760px) {
+      .navlinks { gap:12px; justify-content:flex-end; }
+      .navlinks a { font-size:.82rem; }
+      .feature,.two-col { grid-template-columns:1fr; }
+      .steps { grid-template-columns:1fr; }
+      .hero { padding:76px 0 65px; }
     }
-    #header {
-  background: #0B0F19;
-  z-index: 1000;
-}
+    @media (max-width:480px) {
+      .wrap { width:min(100% - 28px,var(--max)); }
+      nav { align-items:flex-start; padding:15px 0; flex-direction:column; }
+      .navlinks { justify-content:flex-start; }
+      .book-art { min-height:260px; }
+    }
   </style>
-
-  <!-- =======================================================
-  * Template Name: Arsha
-  * Template URL: https://bootstrapmade.com/arsha-free-bootstrap-html-template-corporate/
-  * Updated: Mar 17 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
-
 <body>
-
-  <!-- ======= Header ======= -->
-  <header id="header" class="fixed-top">
-  <nav class="navbar navbar-expand-sm navbar-dark fixed-top " style="background-color: #0B0F19;">
-  <div class="container-fluid">
-    <a class="navbar-brand text-white">
-    </a>
- <h1 class="text-center text-white">Portfolio</h1>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
-      <span class="navbar-toggler-icon"></span></button>
-       <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ml-auto">
-          
-          <li><a class="nav-link scrollto text-white" href="#home">Home</a></li>
-          <li><a class="nav-link scrollto text-white" href="#about">About</a></li>
-          <li><a class="nav-link scrollto text-white" href="#prject">Projects</a></li>
-          <li><a class="nav-link scrollto text-white" href="#skills">Skills</a></li>
-          <li><a class="nav-link scrollto text-white" href="#faq">Developer's Insights</a></li>
-         
-          <li><a class="nav-link scrollto text-white" href="#contact">Contact Us</a></li>
-</ul></div></div>
-  </nav>
-  </header><!-- End Header -->
-
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex align-items-center" style="min-height:100vh;background:#0B0F19; padding-top: 60px;">
-
-    <div class="container">
-
-      <div class="row align-items-center">
-
-        <!-- LEFT SIDE -->
-        <div class="col-lg-6 order-2 order-lg-1 text-center text-lg-start" data-aos="fade-up" data-aos-delay="200">
-
-          <h1 style="font-size:3.5rem;font-weight:bold;color:white;">
-            Hi! I am 
-            <span style="color:#3B82F6;">Harnoor</span>
-          </h1>
-
-          <h4 style="color:#D1D5DB;font-size:1.75rem;padding-top:20px;">
-            Student Developer, Writer & Java Programmer
-          </h4>
-
-          <div class="btn-group-mobile" style="padding-top:30px;">
-
-            <a href="#project"
-               class="btn btn-outline-light"
-               style="padding:12px 30px;border-radius:30px;">
-               View Projects
-            </a>
-
-            <a href="#contact"
-               class="btn btn-outline-light"
-               style="padding:12px 30px;border-radius:30px;">
-               Contact Me
-            </a>
-
-          </div>
-
-        </div>
-
-        <!-- RIGHT SIDE -->
-        <div class="col-lg-6 order-1 order-lg-2 text-center">
-
-          <img src="m.png" class="img-fluid animated" alt="Developer">
-
-        </div>
-
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">HARNOOR<span>.</span></a>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#story">Featured Story</a>
+        <a href="#creative">Creative Work</a>
+        <a href="#technology">Technology</a>
+        <a href="#contact">Contact</a>
       </div>
+    </nav>
+  </header>
 
-    </div>
-
-  </section>
-
-  <main id="main">
-
-    <!-- ======= About Us Section ======= -->
-    <section id="about" class="about">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2><strong>About me</strong></h2>
+  <main>
+    <section class="hero" id="home" style="border-top:0">
+      <div class="wrap">
+        <div class="eyebrow">Writer · Story Creator · Creative Technologist</div>
+        <h1>Stories begin with an idea.<br><em>I build worlds around them.</em></h1>
+        <p class="hero-copy">
+          I'm Harnoor Kaur, a student writer and creator interested in character-driven
+          storytelling, digital media, and the possibilities of bringing original stories
+          to new formats.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#story">Explore my original story <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-secondary" href="mailto:rehmishka2018@gmail.com?subject=Story%20and%20Adaptation%20Enquiry">Contact me</a>
         </div>
+      </div>
+    </section>
 
-        <div class="row content">
-          <div class="col-lg-12">
-            <p style="font-size:1.1rem;line-height:1.6;text-align:justify;">
+    <section id="about">
+      <div class="wrap">
+        <div class="section-kicker">A little about me</div>
+        <h2 class="section-title">A writer with a builder's mindset.</h2>
+        <p class="section-intro">
+          I enjoy creating stories and exploring how ideas can connect with audiences.
+          Alongside writing, I work with web technologies and Java, which gives me another
+          way to experiment, create, and bring projects to life.
+        </p>
+        <div class="two-col">
+          <article class="card">
+            <div class="symbol" aria-hidden="true">✦</div>
+            <h3>Storytelling</h3>
+            <p>I write original fiction and develop story concepts, characters, and narrative ideas. My current focus is my ongoing WebNovel, featured below.</p>
+          </article>
+          <article class="card">
+            <div class="symbol" aria-hidden="true">⌘</div>
+            <h3>Creative technology</h3>
+            <p>I also build websites and Java projects. I'm interested in the intersection of storytelling, digital production, and emerging creative tools.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-              <strong>I am a passionate student developer</strong> with a strong interest in software development, web technologies, and creative problem solving. 
-              Over the years, I have built multiple websites and Java-based projects, including real-world systems designed to help communities and organizations.
-
-              <br><br>
-              Alongside programming, I am also a writer and have published my own ebook and creative stories online. 
-              I enjoy combining technology with creativity to build meaningful digital experiences.
-              <br><br>
-              I have participated in competitive website development events and earned 2nd prize for creating a complete website from scratch within limited time and without internet access.
-              <br><br>
-              Currently, I am focused on improving my skills in software development, creating impactful projects, and preparing for international university opportunities.
-
+    <section id="story">
+      <div class="wrap">
+        <div class="section-kicker">Featured original work</div>
+        <h2 class="section-title">A story I'd love to bring to the screen.</h2>
+        <p class="section-intro">My current featured project is an original WebNovel. Visit the publication page to explore the story.</p>
+        <div class="feature">
+          <div class="book-art" role="img" aria-label="Typographic concept artwork for the featured webnovel">
+            <small>Original WebNovel</small>
+            <strong>Programmed to Love:<br>My Wife Was Designed to Kill Me</strong>
+            <span>Written by Harnoor Kaur</span>
+          </div>
+          <div>
+            <div class="eyebrow">Featured project</div>
+            <h3>Programmed to Love: My Wife Was Designed to Kill Me</h3>
+            <p>
+              An original ongoing webnovel published on WebNovel. This is my featured
+              intellectual property and the story I am interested in developing for a
+              possible vertical short-drama or AI-assisted screen adaptation.
             </p>
+            <div class="meta">
+              <span class="tag">Original fiction</span>
+              <span class="tag">WebNovel</span>
+              <span class="tag">Adaptation interest</span>
+            </div>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://www.webnovel.com/book/programmed-to-love-my-wife-was-designed-to-kill-me_35973464008698605" target="_blank" rel="noopener noreferrer">Read on WebNovel ↗</a>
+            </div>
+            <p class="note">For producers and development teams: I'm open to discussing a potential adaptation, subject to mutually agreed terms and a written agreement.</p>
           </div>
         </div>
-
-      </div>
-    </section><!-- End About Us Section -->
-
-    <div class="img-fluid d-flex flex-column justify-content-center align-items-center test" style="background-image:url('p1.jpg'); background-size: cover; background-repeat: no-repeat;">
-      <h1 class="text-white" style="color:white;">"Building ideas into reality, one project at a time"</h1>
-    </div>
-
-    <!-- ======= Projects Section ======= -->
-    <section id="project" class="services section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Projects</h2>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-6 col-xl-3 d-flex align-items-stretch" data-aos="zoom-in" data-aos-delay="100">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-layer"></i></div>
-              <h4><a href="">Gurudwara Website</a></h4>
-              <p>Designed and developed a responsive website for Kendri Singh Sabha Gurudwara featuring Sikh history, gallery, seva information, donation section, events, and contact integration.</p>
-              <h5>Tech Stack</h5>
-              <p>HTML, CSS, Bootstrap</p>
-            </div>
-          </div>
-
-          <div class="col-lg-6 col-xl-3 d-flex align-items-stretch mt-3 mt-lg-0" data-aos="zoom-in" data-aos-delay="200">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-layer"></i></div>
-              <h4><a href="">Personal Portfolio Website</a></h4>
-              <p>Built a modern animated portfolio website to showcase projects, skills, achievements, and contact information with responsive UI and interactive effects.</p>
-              <h5>Tech Stack</h5>
-              <p>HTML, CSS, Bootstrap</p>
-            </div>
-          </div>
-
-          <div class="col-lg-6 col-xl-3 d-flex align-items-stretch mt-3 mt-lg-0" data-aos="zoom-in" data-aos-delay="300">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-layer"></i></div>
-              <h4><a href="">Personal Websites</a></h4>
-              <p>Designed multiple personalized websites with responsive layouts, custom themes, and interactive sections tailored to individual preferences and requirements.</p>
-              <h5>Tech Stack</h5>
-              <p>HTML, CSS, Bootstrap</p>
-            </div>
-          </div>
-
-          <div class="col-lg-6 col-xl-3 d-flex align-items-stretch mt-3 mt-lg-0" data-aos="zoom-in" data-aos-delay="400">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-layer"></i></div>
-              <h4><a href="">Blog Website</a></h4>
-              <p>Created and managed a personal blog website on WordPress focused on writing, ideas, creativity, and sharing knowledge through stories.</p>
-              <h5>Tech Stack</h5>
-              <p>WordPress, Blogging, Content Design</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="row mt-4">
-          <div class="col-lg-6 d-flex align-items-stretch" data-aos="zoom-in" data-aos-delay="400">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-layer"></i></div>
-              <h4><a href="">Published Book</a></h4>
-              <p>Wrote and published original literary work exploring storytelling, ideas, and creative expression while developing strong communication and narrative-building skills.</p>
-              <h5>Skills</h5>
-              <p>Writing, Editing, Publishing, Creativity</p>
-              <p>Have a webnovel in progress</p>
-            </div>
-          </div>
-
-          <div class="col-lg-6 d-flex align-items-stretch mt-3 mt-lg-0" data-aos="zoom-in" data-aos-delay="500">
-            <div class="icon-box">
-              <div class="icon"><i class="bx bx-layer"></i></div>
-              <h4><a href="">Java Programming Projects</a></h4>
-              <p>Built beginner-to-intermediate Java applications while exploring object-oriented programming concepts, logic building, and problem solving.</p>
-              <h5>Tech Stack</h5>
-              <p>Java, OOP's & Springboot</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section><!-- End Projects Section -->
-
-    <div class="img-fluid d-flex flex-column justify-content-center align-items-center test" style="background-image:url('p2.jpg'); background-size: cover; background-repeat: no-repeat;">
-      <h1 class="text-white">"Code, creativity, and curiosity drive everything I create"</h1>
-    </div>
-
-    <!-- ======= Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Skills</h2>
-          <p>Technologies and tools I work with.</p>
-        </div>
-
-        <div class="row g-3">
-
-          <div class="col-6 col-md-4 col-lg-3">
-            <div class="card text-center shadow border-0 p-3">
-              <i class="bx bxl-java display-3 text-primary"></i>
-              <h5 class="mt-2">Java</h5>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-3">
-            <div class="card text-center shadow border-0 p-3">
-              <i class="bx bxl-html5 display-3 text-danger"></i>
-              <h5 class="mt-2">HTML</h5>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-3">
-            <div class="card text-center shadow border-0 p-3">
-              <i class="bx bxl-css3 display-3 text-info"></i>
-              <h5 class="mt-2">CSS</h5>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-3">
-            <div class="card text-center shadow border-0 p-3">
-              <i class="bx bxl-javascript display-3 text-warning"></i>
-              <h5 class="mt-2">JavaScript</h5>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-3">
-            <div class="card text-center shadow border-0 p-3">
-              <i class="bx bxl-bootstrap display-3" style="color: #7952B3;"></i>
-              <h5 class="mt-2">Bootstrap</h5>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-3">
-            <div class="card text-center shadow border-0 p-3">
-              <i class="bx bxl-wordpress display-3 text-primary"></i>
-              <h5 class="mt-2">WordPress</h5>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-3">
-            <div class="card text-center shadow border-0 p-3">
-              <i class="bx bx-book display-3 text-success"></i>
-              <h5 class="mt-2">Web Novel</h5>
-            </div>
-          </div>
-
-          <div class="col-6 col-md-4 col-lg-3">
-            <div class="card text-center shadow border-0 p-3">
-              <i class="bx bx-code-alt display-3 text-dark"></i>
-              <h5 class="mt-2">Web Dev</h5>
-            </div>
-          </div>
-
-        </div>
-
       </div>
     </section>
 
-    <div class="img-fluid d-flex flex-column justify-content-center align-items-center test" style="background-image:url('bg2.jpg'); background-size: cover; background-repeat: no-repeat;">
-      <h1 class="text-white">"Writing stories in books and logic in code."</h1>
-    </div>
-
-    <!-- ======= FAQ Section ======= -->
-    <section id="faq" class="faq section-bg">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Developer Insights</h2>
+    <section id="creative">
+      <div class="wrap">
+        <div class="section-kicker">Creative work</div>
+        <h2 class="section-title">What I bring to a story project.</h2>
+        <p class="section-intro">My creative practice is growing. These are the areas I am currently developing through my original work.</p>
+        <div class="steps">
+          <article class="step"><b>01 / ORIGINAL FICTION</b><h3>Story concepts</h3><p>Developing original premises and longer-form fictional narratives.</p></article>
+          <article class="step"><b>02 / CHARACTER & PLOT</b><h3>Narrative development</h3><p>Exploring character relationships, motivations, conflict, and story progression.</p></article>
+          <article class="step"><b>03 / ADAPTATION</b><h3>Screen storytelling</h3><p>Interested in learning how original fiction can be adapted into short-form episodic drama.</p></article>
         </div>
-
-        <div class="faq-list">
-          <ul style="list-style: none; padding: 0;">
-            <li data-aos="fade-up" data-aos-delay="100" style="margin-bottom: 1rem;">
-              <a data-bs-toggle="collapse" data-bs-target="#faq-list-1" class="collapse" style="font-size:1rem;cursor: pointer;">
-                <strong>What technologies do you work with?</strong> <i class="bx bx-chevron-down"></i>
-              </a>
-              <div id="faq-list-1" class="collapse show" data-bs-parent=".faq-list" style="margin-top: 0.5rem;">
-                <p style="font-size:0.95rem;">
-                  I primarily work with Java, HTML, CSS, Bootstrap, and basic JavaScript while continuously exploring modern technologies and software development practices.
-                </p>
-              </div>
-            </li>
-
-            <li data-aos="fade-up" data-aos-delay="200" style="margin-bottom: 1rem;">
-              <a data-bs-toggle="collapse" data-bs-target="#faq-list-2" class="collapsed" style="font-size:1rem;cursor: pointer;">
-                <strong>What type of projects have you built?</strong> <i class="bx bx-chevron-down"></i>
-              </a>
-              <div id="faq-list-2" class="collapse" data-bs-parent=".faq-list" style="margin-top: 0.5rem;">
-                <p style="font-size:0.95rem;">
-                  I have built portfolio websites, community-focused management systems, creative writing platforms, and responsive frontend projects. I have also written a webnovel 
-                 <a href=" https://www.webnovel.com/book/programmed-to-love-my-wife-was-designed-to-kill-me_35973464008698605" >Link to the webnovel</a>
-                </p>
-              </div>
-            </li>
-
-            <li data-aos="fade-up" data-aos-delay="300" style="margin-bottom: 1rem;">
-              <a data-bs-toggle="collapse" data-bs-target="#faq-list-3" class="collapsed" style="font-size:1rem;cursor: pointer;">
-                <strong>Do you have real-world project experience?</strong> <i class="bx bx-chevron-down"></i>
-              </a>
-              <div id="faq-list-3" class="collapse" data-bs-parent=".faq-list" style="margin-top: 0.5rem;">
-                <p style="font-size:0.95rem;">
-                  Yes. I developed an inventory management system for a Gurudwara kitchen to help organize and manage supplies efficiently.
-                </p>
-              </div>
-            </li>
-
-            <li data-aos="fade-up" data-aos-delay="400" style="margin-bottom: 1rem;">
-              <a data-bs-toggle="collapse" data-bs-target="#faq-list-4" class="collapsed" style="font-size:1rem;cursor: pointer;">
-                <strong>Have you participated in competitions?</strong> <i class="bx bx-chevron-down"></i>
-              </a>
-              <div id="faq-list-4" class="collapse" data-bs-parent=".faq-list" style="margin-top: 0.5rem;">
-                <p style="font-size:0.95rem;">
-                  Yes. I secured 2nd prize in a website development competition where participants had to build a complete website from scratch within a limited time and without internet access.
-                </p>
-              </div>
-            </li>
-
-            <li data-aos="fade-up" data-aos-delay="500" style="margin-bottom: 1rem;">
-              <a data-bs-toggle="collapse" data-bs-target="#faq-list-5" class="collapsed" style="font-size:1rem;cursor: pointer;">
-                <strong>Are you interested only in programming?</strong> <i class="bx bx-chevron-down"></i>
-              </a>
-              <div id="faq-list-5" class="collapse" data-bs-parent=".faq-list" style="margin-top: 0.5rem;">
-                <p style="font-size:0.95rem;">
-                  No. Along with technology, I am also passionate about writing, storytelling, and creative expression through digital platforms.
-                </p>
-              </div>
-            </li>
-
-            <li data-aos="fade-up" data-aos-delay="600" style="margin-bottom: 1rem;">
-              <a data-bs-toggle="collapse" data-bs-target="#faq-list-6" class="collapsed" style="font-size:1rem;cursor: pointer;">
-                <strong>What are your future goals?</strong> <i class="bx bx-chevron-down"></i>
-              </a>
-              <div id="faq-list-6" class="collapse" data-bs-parent=".faq-list" style="margin-top: 0.5rem;">
-                <p style="font-size:0.95rem;">
-                  I aim to pursue international undergraduate studies in technology-related fields while continuing to build impactful software projects and strengthen my development skills.
-                </p>
-              </div>
-            </li>
-          </ul>
-        </div>
-
       </div>
     </section>
 
-    <div class="img-fluid d-flex flex-column justify-content-center align-items-center test" style="background-image:url('bg.jpg'); background-size: cover; background-repeat: no-repeat;">
-      <h1 class="text-white">"A student today, a creator for tomorrow."</h1>
-    </div>
-
-    <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-title">
-          <h2>Let's Connect</h2>
-          <p>Whether it's collaboration, opportunities, projects, or simply a conversation about technology and creativity — feel free to reach out.</p>
+    <section id="technology">
+      <div class="wrap">
+        <div class="section-kicker">Beyond writing</div>
+        <h2 class="section-title">Technology is another creative tool.</h2>
+        <p class="section-intro">My development experience supports my interest in digital storytelling and creative production.</p>
+        <div class="two-col">
+          <article class="card">
+            <h3>Web & digital projects</h3>
+            <p>Built responsive websites, including a Gurudwara website, personal websites, a portfolio, and a WordPress blog.</p>
+          </article>
+          <article class="card">
+            <h3>Programming</h3>
+            <p>Worked on Java applications and explored object-oriented programming, HTML, CSS, Bootstrap, and related tools.</p>
+          </article>
+          <article class="card">
+            <h3>Community-focused project</h3>
+            <p>Developed an inventory management system intended to help organise supplies for a Gurudwara kitchen.</p>
+          </article>
+          <article class="card">
+            <h3>Achievement</h3>
+            <p>Received second prize in a website development competition involving building a website from scratch under time constraints and without internet access.</p>
+          </article>
         </div>
-
-        <div class="row">
-
-          <div class="col-lg-5 d-flex align-items-stretch">
-            <div class="info w-100">
-              <div class="address mb-3">
-                <i class="bi bi-geo-alt"></i>
-                <h4>Location:</h4>
-                <p>Lucknow, India</p>
-              </div>
-
-              <div class="email mb-3">
-                <i class="bi bi-envelope"></i>
-                <h4>Email:</h4>
-                <p><a href="mailto:rehmishka2018@gmail.com">rehmishka2018@gmail.com</a></p>
-              </div>
-
-              <div class="phone mb-3">
-                <i class="bi bi-github"></i>
-                <h4>Github:</h4>
-                <p><a href="https://github.com/rehmishka2018-cpu" target="_blank">rehmishka2018-cpu</a></p>
-              </div>
-
-              <div class="phone mb-3">
-                <i class="bi bi-wordpress"></i>
-                <h4>Wordpress:</h4>
-                <p><a href="https://rehmishka2018.wordpress.com/" target="_blank">rehmishka2018.wordpress.com</a></p>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="col-lg-7 mt-4 mt-lg-0 d-flex align-items-stretch">
-            <form action="https://formspree.io/f/mlgvlnaj" method="post" role="form" class="php-email-form w-100">
-              <input type="hidden" name="_next" value="thankyou.html">
-              <div class="row">
-                <div class="form-group col-12 col-md-6 mb-3">
-                  <label for="name">Your Name</label>
-                  <input type="text" name="name" class="form-control" id="name" required>
-                </div>
-                <div class="form-group col-12 col-md-6 mb-3">
-                  <label for="email">Your Email</label>
-                  <input type="email" class="form-control" name="email" id="email" required>
-                </div>
-              </div>
-
-              <div class="form-group mb-3">
-                <label for="message">Message</label>
-                <textarea class="form-control" name="message" id="message" rows="8" required></textarea>
-              </div>
-
-              <div class="my-3">
-                <div class="loading">Loading</div>
-                <div class="error-message"></div>
-                <div class="sent-message">Your message has been sent. Thank you!</div>
-              </div>
-
-              <div class="text-center">
-                <button type="submit" class="btn btn-primary">Send Message</button>
-              </div>
-            </form>
-          </div>
-
-        </div>
-
       </div>
-    </section><!-- End Contact Section -->
+    </section>
 
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact">
+          <div class="section-kicker">Let's connect</div>
+          <h2 class="section-title">Have a story opportunity in mind?</h2>
+          <p>
+            I'm interested in connecting with writers, producers, studios, and development
+            teams who work with original stories and short-form drama. For enquiries about
+            my WebNovel or a possible adaptation, please get in touch by email.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="mailto:rehmishka2018@gmail.com?subject=Story%20Adaptation%20Enquiry">Email Harnoor ↗</a>
+            <a class="btn btn-secondary" href="https://github.com/rehmishka2018-cpu" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-secondary" href="https://rehmishka2018.wordpress.com/" target="_blank" rel="noopener noreferrer">WordPress</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- ======= Footer ======= -->
-  <footer id="footer">
-
-    <div class="footer-top">
-      <div class="container">
-        <div class="row">
-
-          <div class="col-12 col-md-6 col-lg-3 footer-contact mb-3 mb-lg-0">
-            <h3>Harnoor Kaur</h3>
-            <p>
-              Lucknow, India
-            </p>
-          </div>
-
-          <div class="col-12 col-md-6 col-lg-3 footer-links mb-3 mb-lg-0">
-            <h4>Useful Links</h4>
-            <ul style="list-style: none; padding: 0;">
-              <li><i class="bx bx-chevron-right"></i> <a href="#hero">Home</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#about">About</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#project">Projects</a></li>
-            </ul>
-          </div>
-
-          <div class="col-12 col-md-12 col-lg-3 footer-links">
-            <h4>Social Networks</h4>
-            <div class="social-links mt-3">
-              <a href="https://github.com/rehmishka2018-cpu" class="github" target="_blank"><i class="bx bxl-github"></i></a>
-              <a href="https://rehmishka2018.wordpress.com/" class="wordpress" target="_blank"><i class="bx bxl-wordpress"></i></a>
-              <a href="https://www.linkedin.com/in/harnoor-kaur-63b688313/" class="linkedin" target="_blank"><i class="bx bxl-linkedin"></i></a>
-            </div>
-          </div>
-
-        </div>
-      </div>
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Harnoor Kaur</span>
+      <span>Writer · Story Creator · Creative Technologist</span>
     </div>
-
-    <div class="container footer-bottom clearfix">
-      <div class="copyright">
-        &copy; Copyright <strong><span>Harnoor Kaur</span></strong>. All Rights Reserved
-      </div>
-    </div>
-
-  </footer><!-- End Footer -->
-
-  <div id="preloader"></div>
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Vendor JS Files -->
-  <script src="vendor/aos/aos.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="vendor/php-email-form/validate.js"></script>
-
-  <script src="js/main.js"></script>
-
+  </footer>
 </body>
-
 </html>
